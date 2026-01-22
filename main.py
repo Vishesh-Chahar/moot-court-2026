@@ -6,7 +6,7 @@ import html
 # =========================
 # CONFIG
 # =========================
-EXCEL_PATH = r"C:\Kaam\projects\newbinness\kanav moot\Final Participants 2026.xlsx"
+EXCEL_PATH = r"Final Participants 2026.xlsx"
 INDEX_COLUMN = "Team Code"
 
 app = FastAPI(title="QR Profile System")

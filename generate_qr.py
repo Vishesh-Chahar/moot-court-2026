@@ -8,7 +8,7 @@ import re
 # =========================
 EXCEL_PATH = r"C:\Kaam\projects\newbinness\kanav moot\Final Participants 2026.xlsx"
 TEAM_CODE_COL = "Team Code"
-BASE_URL = "https://192.168.0.165:8000/person"  # CHANGE to server IP when deploying
+BASE_URL = "https://abc827e1b5ee.ngrok-free.app/person"  # CHANGE to server IP when deploying
 OUTPUT_DIR = "qrs"
 
 # =========================
